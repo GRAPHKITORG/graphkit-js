@@ -13,4 +13,4 @@ There are 2 versions on NPM, but only [the one in the DagreJs org](https://www.n
 
 Graphkit-js is licensed under the terms of the MIT License. See the [LICENSE](LICENSE) file for details.
 
-[npm package manager]: http://npmjs.org/
+[npm package manager]: http://npmjs.org/ 
