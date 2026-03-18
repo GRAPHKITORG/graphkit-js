@@ -8,21 +8,21 @@
 # 安装
 ## npm Install
 ```shell
-$ npm install @dagrejs/graphlib
+$ npm install graphkit-js
 ```
 
 # 介绍
-`Graphlib`是一个JavaScript Lib库，为无向和有向多变图提供数据结构，以及可以一起使用的算法。
+`Graphkit-js`是一个JavaScript Lib库，为无向和有向多变图提供数据结构，以及可以一起使用的算法。
 
 [![Build Status](https://secure.travis-ci.org/dagrejs/graphlib.svg)](http://travis-ci.org/dagrejs/graphlib)
 
 更多学习内容, 查看[wiki](https://github.com/cpettitt/graphlib/wiki)。
 
 # API 指南
-本部分主要阐述graphlib的概念并提供API指南。默认情况下，graphlib函数和对象暴露在graphlib的命名空间下。
+本部分主要阐述graphkit-js的概念并提供API指南。默认情况下，graphkit-js函数和对象暴露在graphkit-js的命名空间下。
 
 # 图像概念
-Graphlib有一种图类型: Graph。
+Graphkit-js有一种图类型: Graph。
 创建一个新的实例:
 ```js
 var g = new Graph();
@@ -38,7 +38,7 @@ var g = new Graph({ directed: true, compound: true, multigraph: true });
 ```
 
 # 展现节点和边线
-在graphlib中，节点由用户提供的字符串id表示。 所有节点相关的函数都使用此字符串id作为唯一标识节点的方式。以下为与节点交互的例子:
+在graphkit-js中，节点由用户提供的字符串id表示。 所有节点相关的函数都使用此字符串id作为唯一标识节点的方式。以下为与节点交互的例子:
 ```js
 var g = new Graph();
 g.setNode("my-id", "my-label");
@@ -46,7 +46,7 @@ g.setNode("my-id", "my-label");
 g.node("my-id"); // return "my-label"
 ```
 
-graphlib中的边由他们连接的节点标识。比如:
+graphkit-js中的边由他们连接的节点标识。比如:
 ```js
 var g = new Graph();
 

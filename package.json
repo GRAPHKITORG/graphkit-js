@@ -1,5 +1,5 @@
 {
-  "name": "@dagrejs/graphlib",
+  "name": "graphkit-js",
   "version": "4.0.2-pre",
   "description": "A directed and undirected multi-graph library",
   "author": "Chris Pettitt <cpettitt@gmail.com>",
@@ -64,6 +64,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/dagrejs/graphlib.git"
+    "url": "https://github.com/GRAPHKITORG/graphkit-js.git"
   }
 }
